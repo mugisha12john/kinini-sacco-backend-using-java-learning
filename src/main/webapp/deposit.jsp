@@ -192,22 +192,24 @@
             font-size: 13px;
             color: #856404;
         }
+        .logout { margin-top: auto; color: #ff4d4d; }
     </style>
 </head>
 <body>
 
-    <aside class="sidebar">
-        <div class="sidebar-logo">Kinini<span>SACCO</span></div>
-        <ul class="nav-menu">
-            <li><a href="dashboard.jsp" class="nav-item ">Dashboard</a></li>
-            <li><a href="deposit.jsp" class="nav-item active">My Savings</a></li>
-            <li><a href="#" class="nav-item">Loan Request</a></li>
-            <li><a href="#" class="nav-item">My Account</a></li>
-            <li><a href="#" class="nav-item">Transaction History</a></li>
-            <li><a href="<%= request.getContextPath() %>/logout" class="nav-item logout">Logout</a></li>
+       <aside class="sidebar">
+           <div class="sidebar-logo">Kinini<span>SACCO</span></div>
+           <ul class="nav-menu">
+               <li><a href="dashboard.jsp" class="nav-item ">Dashboard</a></li>
+               <li><a href="deposit.jsp" class="nav-item active">Deposit</a></li>
+               <li><a href="#" class="nav-item">Loan Request</a></li>
+               <li><a href="#" class="nav-item">My Account</a></li>
+               <li><a href="#" class="nav-item">Transaction History</a></li>
+               <li><a href="view_deposit.jsp" class="nav-item">Deposit History</a></li>
+               <li><a href="<%= request.getContextPath() %>/logout" class="nav-item logout">Logout</a></li>
 
-        </ul>
-    </aside>
+           </ul>
+       </aside>
 
     <div class="main-content">
         <header class="top-nav">
@@ -226,7 +228,7 @@
                     <strong>Note:</strong> Deposits via Mobile Money or Bank may take up to 5 minutes to reflect in your history.
                 </div>
 
-                <form action="deposit_process" method="POST">
+                <form action="deposit_process" method="POST" enctype="multipart/form-data">
 
                     <div class="form-group">
                         <label for="amount">Amount (RWF)</label>
@@ -242,7 +244,10 @@
                             <option value="BANK">BANK</option>
                         </select>
                     </div>
-
+                     <div class="form-group">
+                         <label for="proof">Proof</label>
+                         <input type="file" id="proof" name="proof" accept="pdf,jpg,png">
+                     </div>
                     <div class="form-group">
                         <label for="reference">Reference / Transaction ID</label>
                         <input type="text" id="reference" name="reference" placeholder="Enter receipt or transaction number">

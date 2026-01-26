@@ -87,10 +87,11 @@
         <div class="sidebar-logo">Kinini<span>SACCO</span></div>
         <ul class="nav-menu">
             <li><a href="dashboard.jsp" class="nav-item active">Dashboard</a></li>
-            <li><a href="deposit.jsp" class="nav-item">My Savings</a></li>
+            <li><a href="deposit.jsp" class="nav-item">Deposit</a></li>
             <li><a href="#" class="nav-item">Loan Request</a></li>
             <li><a href="#" class="nav-item">My Account</a></li>
             <li><a href="#" class="nav-item">Transaction History</a></li>
+            <li><a href="#" class="nav-item">Deposit History</a></li>
             <li><a href="<%= request.getContextPath() %>/logout" class="nav-item logout">Logout</a></li>
 
         </ul>
