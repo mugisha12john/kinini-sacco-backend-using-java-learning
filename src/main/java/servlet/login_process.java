@@ -50,7 +50,7 @@ public class login_process extends HttpServlet {
                 // Successful login
                 HttpSession session = request.getSession();
                 session.setAttribute("user", rs.getString("username")); // store username in session
-
+                session.setAttribute("userid", rs.getString("id"));
                 out.println("<script type=\"text/javascript\">");
                 out.println("alert('Login successful! Welcome " + rs.getString("username") + "');");
                 out.println("window.location.href = 'dashboard.jsp';");

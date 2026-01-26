@@ -86,8 +86,8 @@
     <aside class="sidebar">
         <div class="sidebar-logo">Kinini<span>SACCO</span></div>
         <ul class="nav-menu">
-            <li><a href="#" class="nav-item active">Dashboard</a></li>
-            <li><a href="#" class="nav-item">My Savings</a></li>
+            <li><a href="dashboard.jsp" class="nav-item active">Dashboard</a></li>
+            <li><a href="deposit.jsp" class="nav-item">My Savings</a></li>
             <li><a href="#" class="nav-item">Loan Request</a></li>
             <li><a href="#" class="nav-item">My Account</a></li>
             <li><a href="#" class="nav-item">Transaction History</a></li>
