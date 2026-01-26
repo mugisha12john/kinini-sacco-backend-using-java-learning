@@ -26,7 +26,9 @@ public class deposit_process extends HttpServlet {
             response.sendRedirect("login.jsp");
             return;
         }
+
         long clientId = (long) session.getAttribute("userid");
+
         double amount = Double.parseDouble(request.getParameter("amount"));
         String method = request.getParameter("method");
         String reference = request.getParameter("reference");

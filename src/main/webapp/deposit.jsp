@@ -22,7 +22,7 @@
 %>
 <%
     String success = request.getParameter("success");
-    if ("deposit".equals(success)) {
+    if ("true".equals(success)) {
 %>
     <script>
         alert("Deposit submitted successfully and is pending approval.");
