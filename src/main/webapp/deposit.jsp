@@ -205,7 +205,7 @@
                <li><a href="#" class="nav-item">Loan Request</a></li>
                <li><a href="#" class="nav-item">My Account</a></li>
                <li><a href="#" class="nav-item">Transaction History</a></li>
-               <li><a href="view_deposit.jsp" class="nav-item">Deposit History</a></li>
+               <li><a href="view_deposit" class="nav-item">Deposit History</a></li>
                <li><a href="<%= request.getContextPath() %>/logout" class="nav-item logout">Logout</a></li>
 
            </ul>
